@@ -1,0 +1,3 @@
+O bot só funciona se tiver cookies para passar pela verificação de bot do youtube.
+
+Pegue seu cookies do youtube com uma extensão no seu navegador chamada "get cookies.txt" e cole aqui!
